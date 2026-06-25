@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#16213e"/>
+  <!-- 桥拱 -->
+  <path d="M80 360 L160 280 L192 300 L256 250 L320 300 L352 280 L432 360" stroke="#ff9f43" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 桥墩 -->
+  <rect x="175" y="340" width="18" height="60" rx="4" fill="#ff9f43" opacity="0.8"/>
+  <rect x="235" y="320" width="18" height="80" rx="4" fill="#ff9f43" opacity="0.8"/>
+  <rect x="295" y="340" width="18" height="60" rx="4" fill="#ff9f43" opacity="0.8"/>
+  <!-- 水面 -->
+  <path d="M50 400 Q130 380 256 400 Q382 420 462 400" stroke="#4facfe" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M50 420 Q130 400 256 420 Q382 440 462 420" stroke="#4facfe" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <!-- 星光点缀 -->
+  <circle cx="90" cy="80" r="8" fill="#feca57" opacity="0.9"/>
+  <circle cx="422" cy="100" r="6" fill="#feca57" opacity="0.7"/>
+  <circle cx="200" cy="60" r="5" fill="#feca57" opacity="0.6"/>
+  <circle cx="380" cy="70" r="4" fill="#feca57" opacity="0.5"/>
+  <circle cx="130" cy="120" r="4" fill="#fff" opacity="0.4"/>
+  <circle cx="450" cy="160" r="3" fill="#fff" opacity="0.3"/>
+  <!-- 温暖的心形光 -->
+  <path d="M256 160 C256 140, 240 130, 232 140 C224 130, 208 140, 208 160 C208 185, 232 200, 256 218 C280 200, 304 185, 304 160 C304 140, 288 130, 280 140 C272 130, 256 140, 256 160Z" fill="#e94560" opacity="0.85"/>
+</svg>

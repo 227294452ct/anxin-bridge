@@ -1,0 +1,41 @@
+{
+  "name": "安心桥",
+  "short_name": "安心桥",
+  "description": "心理危机干预与安全计划助手",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16213e",
+  "theme_color": "#16213e",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "zh-CN",
+  "categories": ["health", "lifestyle", "medical"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "安全计划",
+      "short_name": "安全计划",
+      "description": "打开我的个人安全计划",
+      "url": "/#/plan"
+    },
+    {
+      "name": "情绪急救",
+      "short_name": "情绪急救",
+      "description": "快速进入情绪稳定化练习",
+      "url": "/#/firstaid"
+    },
+    {
+      "name": "紧急求助",
+      "short_name": "紧急求助",
+      "description": "查看危机热线与紧急资源",
+      "url": "/#/emergency"
+    }
+  ]
+}

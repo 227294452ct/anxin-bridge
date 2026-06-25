@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#16213e" />
+    <meta name="description" content="安心桥 — 心理危机干预与安全计划助手：预警信号识别、情绪稳定化练习、希望盒子、紧急资源连接。" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="安心桥" />
+    <link rel="manifest" href="/anxin-bridge/manifest.json" crossorigin="anonymous" />
+    <link rel="icon" type="image/svg+xml" href="/anxin-bridge/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <title>安心桥 — 心理危机干预与安全计划助手</title>
+    <script type="module" crossorigin src="/anxin-bridge/assets/index-Btzl6j6u.js"></script>
+    <link rel="stylesheet" crossorigin href="/anxin-bridge/assets/index-BE5YO0XT.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && location.hostname !== 'localhost') {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker
+            .register('/sw.js')
+            .then((reg) => {
+              console.log('[SW] Registered:', reg.active ? reg.active.scriptURL : 'activating');
+            })
+            .catch((err) => {
+              console.warn('[SW] Registration failed:', err);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
